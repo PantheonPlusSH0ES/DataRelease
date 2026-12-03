@@ -29,3 +29,11 @@ The new NIR Cepheid data from SH0ES in the Riess et al (2022) and Yuan et al. (2
 
 Dec 12, 2022:
 Table 2 has been uploaded (and associated readme)
+
+
+## SH0ES-2025
+
+Please see The Astrophysical Journal Letters, Volume 992, Issue 2, id.L34
+and the updated host_data file that includes the JWST Cepheids, available on the branch above this page host_data_wJWST.dat
+
+
